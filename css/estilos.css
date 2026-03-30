@@ -1,0 +1,358 @@
+@font-face {
+    font-family: 'Bangers';
+    src: url('../fonts/Bangers-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Nunito';
+    src: url('../fonts/Nunito-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Nunito';
+    src: url('../fonts/Nunito-Bold.ttf') format('truetype');
+    font-weight: 700;
+    font-style: normal;
+}
+
+html {
+    scrollbar-gutter: stable;
+}
+
+body,
+h1,
+h2,
+ul,
+li,
+a {
+    margin: 0;
+    padding: 0;
+    font-family: 'Nunito', Calibri, Arial;
+}
+
+body {
+    background-color: #EDE8D0;
+}
+
+header {
+    background-color: #22384F;
+    padding-left: 50px;
+    padding-right: 50px;
+    padding-top: 7px;
+    padding-bottom: 7px;
+    display: flex;
+    align-items: center;
+}
+
+
+header span {
+    color: #F0C040;
+    font-size: 26px;
+    font-weight: bold;
+    font-family: 'Bangers', cursive;
+    letter-spacing: 2px;
+    margin-left: 10px;
+}
+
+header ul {
+    margin-left: auto;
+    list-style: none;
+    display: flex;
+    gap: 10px;
+}
+
+
+header ul li a {
+    text-decoration: none;
+    color: #EDE8D0;
+    font-size: 15px;
+    font-weight: 700;
+    padding: 8px 16px;
+    border-radius: 6px;
+    border: 2px solid #EDE8D0;
+    letter-spacing: 1px;
+    transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+
+header ul li a:hover {
+    background-color: #F0C040;
+    color: #22384F;
+    border-color: #F0C040;
+}
+
+main article {
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 100px;
+    padding-right: 100px;
+}
+
+article.uno {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+}
+
+article.uno ul {
+    background-color: #ffffff;
+    border-radius: 10px;
+    padding: 12px 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+    list-style: none;
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+article.dos {
+    text-align: center;
+    padding-left: 50px;
+    padding-right: 50px;
+    padding-bottom: 20px;
+    position: relative;
+}
+
+article.dos img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    display: block;
+    border-radius: 8px;
+}
+
+article.dos .texto-imagen {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #ffffff;
+    font-family: 'Bangers', cursive;
+    font-size: 42px;
+    letter-spacing: 3px;
+    text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.7);
+    pointer-events: none;
+}
+
+article.login {
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+article.login form {
+    background-color: #ffffff;
+    border-radius: 10px;
+    padding: 40px 50px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    border: none;
+    text-align: left;
+    width: 100%;
+    max-width: 350px;
+}
+
+article.login h1 {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 25px;
+    color: #22384F;
+}
+
+article.login label {
+    font-size: 16px;
+    font-weight: bold;
+    color: #333;
+}
+
+article.login input {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-family: 'Nunito', Calibri, Arial;
+}
+
+article.login input:focus {
+    outline: none;
+    border-color: #F0C040;
+    box-shadow: 0 0 5px rgba(240, 192, 64, 0.5);
+}
+
+article.login button {
+    display: block;
+    margin: 20px auto 0 auto;
+    padding: 10px 40px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    background-color: #22384F;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    transition: background-color 0.2s ease, color 0.2s ease;
+    font-family: 'Nunito', Calibri, Arial;
+}
+
+article.login button:hover {
+    background-color: #F0C040;
+    color: #22384F;
+}
+
+article.galeria {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 30px 60px;
+}
+
+.tarjeta {
+    border: 1px solid #cccccc;
+    padding: 15px;
+    text-align: left;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.10);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    background-color: #ffffff;
+}
+
+.tarjeta:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+}
+
+.tarjeta img {
+    width: 180px;
+    height: 270px;
+    object-fit: cover;
+    object-position: top;
+    display: block;
+    border: 1px solid #cccccc;
+}
+
+.imagenes {
+    display: flex;
+    gap: 6px;
+    justify-content: center;
+    margin: 8px 0;
+}
+
+.tarjeta p {
+    font-size: 15px;
+    margin: 6px 0;
+}
+
+.tarjeta input[type="number"] {
+    width: 60px;
+    padding: 3px;
+    font-size: 14px;
+}
+
+
+footer {
+    background-color: #22384F;
+    color: #ffffff;
+    text-align: center;
+    font-size: 25px;
+    padding-top: 45px;
+    padding-bottom: 45px;
+    letter-spacing: 1px;
+}
+
+.encabezado {
+    width: 16%;
+    height: auto;
+}
+
+.nav {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    display: block;
+}
+
+.gerente {
+    width: 18%;
+    height: auto;
+}
+
+@media screen and (max-width: 800px) {
+
+    header {
+        padding-left: 10px;
+        padding-right: 10px;
+        padding-top: 8px;
+        padding-bottom: 8px;
+        align-items: center;
+    }
+
+    header img {
+        width: 40px;
+    }
+
+    header span {
+        font-size: 20px;
+        margin-left: 6px;
+    }
+
+    header ul {
+        gap: 5px;
+        flex-wrap: wrap;
+        justify-content: flex-end;
+        margin-left: auto;
+    }
+
+    header ul li a {
+        font-size: 9px;
+        padding: 4px 7px;
+        letter-spacing: 0.3px;
+    }
+
+    .encabezado {
+        width: 180px;
+        height: auto;
+    }
+
+    .gerente {
+        width: 35%;
+        height: auto;
+    }
+
+    nav {
+        padding-left: 0;
+    }
+
+    main article {
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+
+    main article h1 {
+        font-size: 30px;
+    }
+
+    main article h2 {
+        font-size: 25px;
+    }
+
+    main article p {
+        font-size: 20px;
+    }
+
+    footer {
+        font-size: 20px;
+    }
+
+    article.galeria {
+        grid-template-columns: 1fr;
+        padding: 20px 10px;
+    }
+
+}
