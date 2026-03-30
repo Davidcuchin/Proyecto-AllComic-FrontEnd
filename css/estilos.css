@@ -1,24 +1,26 @@
+/* aqui agrego las fuentes que descargue, las guarde en la carpeta fuentes */
 @font-face {
     font-family: 'Bangers';
-    src: url('../fonts/Bangers-Regular.ttf') format('truetype');
+    src: url('../fuentes/Bangers-Regular.ttf') format('truetype');
     font-weight: 400;
     font-style: normal;
 }
 
 @font-face {
     font-family: 'Nunito';
-    src: url('../fonts/Nunito-Regular.ttf') format('truetype');
+    src: url('../fuentes/Nunito-Regular.ttf') format('truetype');
     font-weight: 400;
     font-style: normal;
 }
 
 @font-face {
     font-family: 'Nunito';
-    src: url('../fonts/Nunito-Bold.ttf') format('truetype');
+    src: url('../fuentes/Nunito-Bold.ttf') format('truetype');
     font-weight: 700;
     font-style: normal;
 }
 
+/* sirve para que no de un salto que me salia hacia los lados al cargar las paginas o cortas o largas, busque y esto lo soluciono*/
 html {
     scrollbar-gutter: stable;
 }
@@ -35,8 +37,21 @@ a {
 }
 
 body {
+    /* por si acaso XD */
     background-color: #EDE8D0;
+
+    background-image: url('../imagenes/fondomejorado.png');
+
+    background-size: cover;
+
+    background-position: center;
+    /* imagen centrada*/
+    background-repeat: no-repeat;
+    /* escala la imagen */
+    background-attachment: fixed;
+    /* hace que se quede quieta la imagen */
 }
+
 
 header {
     background-color: #22384F;
@@ -46,15 +61,10 @@ header {
     padding-bottom: 7px;
     display: flex;
     align-items: center;
-}
-
-header span {
-    color: #F0C040;
-    font-size: 26px;
-    font-weight: bold;
-    font-family: 'Bangers', cursive;
-    letter-spacing: 2px;
-    margin-left: 10px;
+    background-image: url('../imagenes/fondoheader.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 }
 
 header ul {
@@ -64,6 +74,7 @@ header ul {
     gap: 10px;
 }
 
+/* Le puse estilo a los botones como lo habiamos visto en clases, aunque me termino gustando mas usar esta herramienta de transition poruqe le da un efecto de animacion suave, una separacion de las letras, el borde ajustado  demas, esta bueno no?*/
 header ul li a {
     text-decoration: none;
     color: #EDE8D0;
@@ -76,6 +87,7 @@ header ul li a {
     transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
 }
 
+/* Ccambia los colores al posar el mouse */
 header ul li a:hover {
     background-color: #F0C040;
     color: #22384F;
@@ -89,6 +101,7 @@ main article {
     padding-right: 100px;
 }
 
+/* ajusto de acuerdo a como se veia en la foto de referencia a realizar */
 article.uno {
     display: flex;
     align-items: center;
@@ -96,6 +109,7 @@ article.uno {
     gap: 40px;
 }
 
+/* quise darle un efecto mas profesional al bloque de texto, pedi un poco de ayuda sobre todo con lo de la sombra, espero que le haya gustado */
 article.uno ul {
     background-color: #ffffff;
     border-radius: 10px;
@@ -106,6 +120,7 @@ article.uno ul {
     font-size: 14px;
 }
 
+/* queria colocar texto encima, y seria mas facil si hubiera editado la imagen pero vi que usar relative y el absolute en el texto generaba lo mismo */
 article.dos {
     text-align: center;
     padding-left: 50px;
@@ -122,6 +137,7 @@ article.dos img {
     border-radius: 8px;
 }
 
+/* aqui estaba lo que mencione arriba jeje, son sombra y todo, me quedo gustando esa herramienta*/
 article.dos .texto-imagen {
     position: absolute;
     top: 50%;
@@ -135,6 +151,7 @@ article.dos .texto-imagen {
     pointer-events: none;
 }
 
+/* esto es el diseno de la pantalla iniciar sesion, ocn las sombras, el dorado al dar click que en realidad fue un ajuste que me recomendaron pero quedo bien*/
 article.login {
     display: flex;
     justify-content: center;
@@ -203,6 +220,7 @@ article.login button:hover {
     color: #22384F;
 }
 
+/* aqui no sabia muy bien como hacer que se ordene estrictamente en las 3 columnas del mismo tamano no me funcionabaa asi que busque y esto fue lo que me ayudo con el fr refiriendose a la fraccion para cada una*/
 article.galeria {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -210,6 +228,8 @@ article.galeria {
     padding: 30px 60px;
 }
 
+/* aqui el efecto mas genial de la pagina */
+/* aparte del diseno que igual he mantenido de las sombras y todo, en el hover al posar el mouse se eleva la tarjeta con efecto de mas sombra debajo, epico*/
 .tarjeta {
     border: 1px solid #cccccc;
     padding: 15px;
@@ -219,6 +239,7 @@ article.galeria {
     transition: transform 0.2s ease, box-shadow 0.2s ease;
     background-color: #ffffff;
 }
+
 
 .tarjeta:hover {
     transform: translateY(-5px);
@@ -253,6 +274,7 @@ article.galeria {
 }
 
 
+/* El footer, no me di el tiempo de quizas darle otro toque  */
 footer {
     background-color: #22384F;
     color: #ffffff;
@@ -261,6 +283,11 @@ footer {
     padding-top: 45px;
     padding-bottom: 45px;
     letter-spacing: 1px;
+    background-image: url('../imagenes/fondoheader.png');
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 }
 
 header>a {
@@ -305,6 +332,7 @@ header>a {
         margin-left: 6px;
     }
 
+    /* botones mas pequenos y mas a la derecha, me costo que se viera bien, esta fue la solucion que encontre del wrap */
     header ul {
         gap: 5px;
         flex-wrap: wrap;
@@ -318,6 +346,7 @@ header>a {
         letter-spacing: 0.3px;
     }
 
+    /* el logo mas grande y centrado verticalmente */
     header>a {
         width: 180px;
         display: block;
@@ -328,6 +357,7 @@ header>a {
         height: auto;
     }
 
+    /* Imagen de mi mas grande*/
     .gerente {
         width: 35%;
         height: auto;
@@ -360,7 +390,9 @@ header>a {
 
     article.galeria {
         grid-template-columns: 1fr;
+        /* Pasa todo a una sola columna, totalmente necesario a mi parecer, nuevamente usando lo de fr, es util la verdad */
         padding: 20px 10px;
+        /* Menos espacio a los lados*/
     }
 
 }
